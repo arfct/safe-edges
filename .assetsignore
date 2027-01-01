@@ -1,0 +1,7 @@
+# Publish only the tester, the library and the examples
+/*
+!/index.html
+!/safe-edges.js
+!/tailwind
+!/examples
+/examples/src.css

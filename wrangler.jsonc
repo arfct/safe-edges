@@ -1,0 +1,9 @@
+{
+  "name": "safe",
+  "account_id": "c0912e10eadeaa117b0067ab29b55da6",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "safe.arfct.dev/*", "zone_name": "arfct.dev" }],
+  "workers_dev": false,
+  // .assetsignore lists what is published from the repo root
+  "assets": { "directory": "." }
+}
