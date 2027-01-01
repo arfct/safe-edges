@@ -2,7 +2,11 @@
   "name": "safe",
   "account_id": "c0912e10eadeaa117b0067ab29b55da6",
   "compatibility_date": "2026-12-01",
-  "routes": [{ "pattern": "safe.arfct.dev/*", "zone_name": "arfct.dev" }],
+  "routes": [
+    { "pattern": "safe.arfct.dev/*", "zone_name": "arfct.dev" },
+    // size.fyi has no wildcard DNS record, so this name needs a custom domain
+    { "pattern": "view.size.fyi", "custom_domain": true }
+  ],
   "workers_dev": false,
   // .assetsignore lists what is published from the repo root
   "assets": { "directory": "." }
