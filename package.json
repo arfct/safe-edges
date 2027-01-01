@@ -3,10 +3,13 @@
   "private": true,
   "scripts": {
     "build": "tailwindcss -i examples/src.css -o examples/app.css --minify",
-    "watch": "tailwindcss -i examples/src.css -o examples/app.css --watch"
+    "watch": "tailwindcss -i examples/src.css -o examples/app.css --watch",
+    "dev": "wrangler dev --host localhost:8787",
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.0",
-    "tailwindcss": "^4.1.0"
+    "tailwindcss": "^4.1.0",
+    "wrangler": "4.176.2"
   }
 }
