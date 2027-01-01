@@ -4,7 +4,7 @@ True safe areas for the web on iPhone. Safari on iPhone Duo lays pages out besid
 
 Planned: true safe areas on standard iPhones as well.
 
-- [`index.html`](index.html): the safe area tester, at [view.size.fyi](https://view.size.fyi/) and [safe.arfct.dev](https://safe.arfct.dev/). Real insets, the strip, the bottom toolbar and the strip's empty slot, measured live.
+- [`index.html`](index.html): the safe area tester, at [viewport.fyi](https://viewport.fyi/), [view.size.fyi](https://view.size.fyi/) and [safe.arfct.dev](https://safe.arfct.dev/). Real insets, the strip, the bottom toolbar and the strip's empty slot, measured live.
 - [`safe-edges.js`](safe-edges.js): widens the page under the strip and publishes the safe areas Safari should have reported.
 - [`tailwind/safe-edges.css`](tailwind/safe-edges.css): Tailwind v4 utilities over those values.
 - [`examples/`](examples/index.html): three example apps and four single-pattern pages.
@@ -86,4 +86,4 @@ Each has a **Narrow** / **Wide** link (`?narrow`) to compare with Safari's own l
 
 ## Deploy
 
-The Cloudflare Worker `safe` serves the tester at [view.size.fyi](https://view.size.fyi/) and [safe.arfct.dev](https://safe.arfct.dev/), with the examples under `/examples/` on both. CI deploys it on a push to `main`; `npm run deploy` does it by hand. [`.assetsignore`](.assetsignore) lists what is published. GitHub Pages serves the same `main` at [arfct.github.io/safe-edges](https://arfct.github.io/safe-edges/).
+The Cloudflare Worker `safe` serves the tester at [viewport.fyi](https://viewport.fyi/), [view.size.fyi](https://view.size.fyi/) and [safe.arfct.dev](https://safe.arfct.dev/), with the examples under `/examples/` on each. CI deploys it on a push to `main`; `npm run deploy` does it by hand. [`.assetsignore`](.assetsignore) lists what is published. GitHub Pages serves the same `main` at [arfct.github.io/safe-edges](https://arfct.github.io/safe-edges/).
